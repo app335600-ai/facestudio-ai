@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FaceStudio AI — Face Swap</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="brand"><span class="logo">✦</span><span>FaceStudio <i>AI</i></span></div><span class="status" id="status">সার্ভার পরীক্ষা হচ্ছে…</span></header>
+<main>
+  <section class="hero"><p class="eyebrow">AI IMAGE STUDIO</p><h1>তোমার ছবিতে নতুন <em>লুক</em></h1><p>দুটি ছবি আপলোড করে AI Face Swap তৈরি করো।</p></section>
+  <section class="panel">
+    <div class="uploads">
+      <label class="upload" for="source"><span class="step">01</span><div class="preview" id="sourcePreview">＋</div><b>Face ছবি</b><small>যে মুখটি ব্যবহার করবে</small><input id="source" type="file" accept="image/*"></label>
+      <div class="swap-icon">⇄</div>
+      <label class="upload" for="target"><span class="step">02</span><div class="preview" id="targetPreview">＋</div><b>Target ছবি</b><small>যে ছবিতে মুখ বসবে</small><input id="target" type="file" accept="image/*"></label>
+    </div>
+    <p class="notice">শুধু নিজের ছবি বা অনুমতি পাওয়া প্রাপ্তবয়স্ক ব্যক্তির ছবি ব্যবহার করো। কারও পরিচয় নকল বা প্রতারণার জন্য ব্যবহার কোরো না।</p>
+    <button id="go">✦  AI Face Swap তৈরি করো</button>
+    <p class="message" id="message" aria-live="polite"></p>
+    <section class="result" id="result" hidden><h2>তোমার ফলাফল</h2><img id="resultImage" alt="AI face swap result"><a id="download" download="facestudio-result.png">ছবি ডাউনলোড</a></section>
+  </section>
+  <p class="foot">তোমার API key সার্ভারে রাখো—কখনো HTML/JavaScript-এ দিও না।</p>
+</main>
+<script src="/app.js"></script>
+</body></html>
